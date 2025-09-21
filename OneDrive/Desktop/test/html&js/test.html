@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="test.css">
+        <title>CSS & JavaScript Experience</title>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Bringing Web Pages to Life with CSS & JavaScript</h1>
+                <p>An interactive experience combining CSS3 animations with
+                    JavaScript functionality</p>
+            </header>
+
+            <!-- Part 1: CSS3 Animations -->
+            <section id="part1">
+                <h2>Part 1: CSS3 Transitions and Animations</h2>
+                <p>These elements use only CSS for their animations and
+                    transitions.</p>
+
+                <h3>Button Hover Effects</h3>
+                <div>
+                    <button class="btn">Hover Me</button>
+                    <button class="btn" style="background: #e74c3c;">Hover Me
+                        Too</button>
+                    <button class="btn" style="background: #2ecc71;">And
+                        Me</button>
+                </div>
+
+                <h3>Keyframe Animations</h3>
+                <div class="animation-demo">
+                    <div class="box fade-in">Fade In</div>
+                    <div class="box slide-in">Slide In</div>
+                    <div class="box pulse">Pulse</div>
+                    <div class="box spin">Spin</div>
+                </div>
+
+                <h3>Card Flip Animation</h3>
+                <div class="card-container">
+                    <div class="card">
+                        <div class="card-front">
+                            <h3>Front Side</h3>
+                            <p>Click to flip</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>Back Side</h3>
+                            <p>Wow! CSS 3D transforms!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Loading Animation</h3>
+                <div class="loader">
+                    <div class="loader-dot"></div>
+                    <div class="loader-dot"></div>
+                    <div class="loader-dot"></div>
+                </div>
+            </section>
+
+            <!-- Part 2: JavaScript Functions -->
+            <section id="part2">
+                <h2>Part 2: JavaScript Functions — Scope, Parameters & Return
+                    Values</h2>
+                <p>These functions demonstrate parameter usage, return values,
+                    and scope awareness.</p>
+
+                <div class="js-demo">
+                    <div class="demo-controls">
+                        <button class="btn" id="calculateBtn">Calculate
+                            Area</button>
+                        <button class="btn" id="stringBtn">String
+                            Manipulation</button>
+                        <button class="btn" id="counterBtn">Counter
+                            Demo</button>
+                    </div>
+
+                    <div class="demo-result" id="jsResult">
+                        Results will appear here...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part 3: Combined CSS & JavaScript -->
+            <section id="part3">
+                <h2>Part 3: Combining CSS Animations with JavaScript</h2>
+                <p>JavaScript is used to dynamically trigger CSS animations and
+                    transitions.</p>
+
+                <div class="combined-demo">
+                    <div class="demo-card">
+                        <h3>Animation Control</h3>
+                        <div class="color-box" id="animBox"></div>
+                        <button class="btn" id="startAnim">Start
+                            Animation</button>
+                        <button class="btn" id="stopAnim">Stop
+                            Animation</button>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Modal Popup</h3>
+                        <p>Click the button to trigger a modal with slide and
+                            fade effects</p>
+                        <button class="btn" id="openModal">Open Modal</button>
+                    </div>
+
+                    <div class="demo-card">
+                        <h3>Dynamic Styling</h3>
+                        <div class="color-box" id="colorBox"></div>
+                        <div>
+                            <button class="btn" id="changeColor">Change
+                                Color</button>
+                            <button class="btn" id="changeShape">Change
+                                Shape</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modal -->
+            <div class="modal" id="demoModal">
+                <div class="modal-content">
+                    <span class="close-btn" id="closeModal">&times;</span>
+                    <h2>CSS Animation + JavaScript</h2>
+                    <p>This modal was triggered using JavaScript but animated
+                        with CSS!</p>
+                    <p>Notice the smooth fade in and slide up effect when it
+                        appears.</p>
+                </div>
+            </div>
+
+            <footer>
+                <p>CSS & JavaScript Interactive Experience - Created for
+                    educational purposes</p>
+            </footer>
+        </div>
+        <script src="test.js"></script>
+    </body>
+</html>
